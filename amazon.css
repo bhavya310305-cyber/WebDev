@@ -1,0 +1,817 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    min-height: 5930px;
+}
+#upper_part{
+    min-height: 4765px;
+    background-color: #e9e9e9;
+}
+#nav{
+    height:auto;
+    width: 100%;
+    border: 1px solid black;
+    background-color: #000;
+    display: flex;
+}
+#logo{
+    margin: 13px;
+    height: 45px;
+    margin-top: 17px;
+    border: 2px solid transparent;     /* Space reserved */
+    box-sizing: border-box;
+    width: 109px;
+}
+#delivery{
+    margin-top: 22px;
+    color: white;
+}
+#deliver-to{
+    color: white;
+    font-weight:lighter;
+    margin-top: 15px;
+}
+.country{
+    font-weight: 900;
+    margin-bottom: 16px;
+    font-size: medium;
+}
+.searchbox{
+    margin: 10px;
+    margin-left: 20px; 
+    display: flex;
+}
+#selecct{
+    height: 40px;
+    width: 55px;
+    padding: 4px;
+    background-color: lightgray;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+#Search_amazon{
+    margin: 9px;
+    color: dimgray;
+    font-weight: 400;
+    font-size:large;
+}
+#search{
+    width: 42px;
+    height: 40px;
+    background-color: rgb(246, 199, 89);
+    border-radius: 4px;
+    text-align: center;
+    justify-items: center;
+    margin-left: -10px;   
+}
+#search:hover{
+    cursor: pointer;
+}
+#identity{
+    display: flex;
+    margin-left: 15px;
+    border: 2px solid transparent;     /* Space reserved */
+    box-sizing: border-box;
+    width: 52px;
+}
+#eng{
+    height: 44px;
+    width: 50px;
+    margin: 1px;
+    padding: 4px;
+    margin-top: 24px;
+}
+#lang{
+    color: white;
+    font-weight: bolder;
+    margin-top: 26px;
+    margin-left: -2px;
+    font-size: medium;
+    
+}
+#searchitem{
+    height: 36px;
+    width: 775px;
+    margin-left: -12px;
+    margin-top: -10px;  
+    font-size: medium;
+    padding-left: 8px;
+}
+#signin{
+    color: white;
+    font-weight:300;
+    margin-left: 20px;
+    font-size:small;
+    margin-top: 18px;
+}
+#account{
+    color: white;
+    margin-left: 20px;
+    font-size: medium;
+    font-weight: 800;
+    margin-top: -4px;
+}
+#return{
+    color: white;
+    font-weight:300;
+    margin-left: 15px;
+    font-size:small;
+    margin-top: 18px;
+}
+#order{
+    color: white;
+    margin-left: 15px;
+    font-size: medium;
+    font-weight: 800;
+    margin-top: -4px;
+}
+#icon{
+    height: 32px;
+    width: auto;
+    margin-left: 4px;
+    margin-top: 14px;
+}
+#cart{
+    color: white;
+    margin-left: 4px;
+    font-size: medium;
+    font-weight: 800;
+    margin-top: 31px;
+}
+#carticon{
+    display:flex;
+}
+#navsec{
+    height: 40px;
+    width: 100%;
+    background-color: #232F3E;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+#allthree{
+    margin-left: 8px;
+    
+}
+#allw{
+    color: white;
+    margin-left: -6px;
+    font-weight: 700;
+}
+#allMenuTrigger{
+    display: flex;
+}
+#deal{
+    color: white;
+    font-weight: 500;
+}
+#register{
+    color: white;
+    font-weight: 500;
+}
+#prime{
+    color: white;
+    font-weight: 500;
+    width: 88px;
+}
+#gift{
+    color: white;
+    font-weight: 500;
+}
+#customer{
+    color: white;
+    font-weight: 500;
+}
+#sell{
+    color: white;
+    font-weight: 500;
+}
+#first{
+    background-image: url('first_image.jpg');
+    background-size: cover;        /*scales image to cover the box  */
+    background-repeat: no-repeat; /* prevents repeating */
+    height: 550px;
+    width: 99%;
+    align-items: center;
+    margin-left: 8px;
+}
+#arrow_b{
+    margin: 20px;
+    position: relative;
+    display: inline-block;
+    opacity: 1;
+    height: 15px;
+    width: 20px;
+    margin-top: 25px;
+}
+#amazon{
+    background-color: white;
+    height: 30px;
+    width: 97%;
+    margin-top: 190px;
+    margin-left: 22px;
+    text-align: center;
+    padding-top: 9px;
+}
+#sec_row,#third_row,#fourth_row,#fifth_row,#sixth_row{
+    display: flex;
+}
+#sec_row1,#sec_row2,#sec_row3,#sec_row4{
+    flex-direction: column;
+    margin-top: 168px;
+    width: 480px;
+    height: 385px;
+    background-color: white;
+    margin: 22px;
+    padding: 18px 0px 15px;
+}
+#third_row1,#third_row2,#third_row3,#third_row4{
+    flex-direction: column;
+    width: 390px;
+    height: 385px;
+    background-color: white;
+    margin: 18px;
+    padding: 20px 0px 15px;
+}
+#fourth_row1,#fourth_row2,#fourth_row3,#fourth_row4,#fifth_row1,#fifth_row2,#fifth_row3,#fifth_row4,#sixth_row1,#sixth_row2,#sixth_row3,#sixth_row4{
+    flex-direction: column;
+    margin-top: 168px;
+    width: 390px;
+    height: 385px;
+    background-color: white;
+    margin: 22px;
+    padding: 18px 0px 15px;
+}
+#third_row{
+    margin-top: 185px;
+}
+#third_row1,#best_sel,#fourth_row1,#Home_kit,#Egames,#fifth_row1,#fifth_row2,#fifth_row3,#fifth_row4,#personal,#Shop,#sixth_row1,#sixth_row2,#sixth_row4,#access{
+   margin-left: 30px;
+}
+#third_row4,#fourth_row4,#fifth_row4{
+    margin-right: 30px;
+    margin-right: 30px;
+}
+#third_row2,#third_row3,#third_row4{
+    margin-left: 0px;
+}
+#sec_row2,#sec_row3,#sec_row4{
+    margin-left: 0px;
+}
+#fourth_row2,#fourth_row3,#fourth_row4{
+    margin-left: 0px;
+}
+#fifth_row2,#fifth_row3,#fifth_row4{
+    margin-left: 0px;
+}
+#sixth_row2,#sixth_row3,#sixth_row4{
+    margin-left: 0px;
+}
+#sec_row1,#sec_row2,#sec_row3,#sec_row4,#third_row1,#third_row2,#third_row3,#third_row4,#best_seller,#top_india,#fourth_row1,#fourth_row2,#fourth_row3,#fourth_row4,#Home_Kitchen,#Video_Games,#fifth_row1,#fifth_row2,#fifth_row3,#fifth_row4,#Personal_Care,#Shop_now,#sixth_row1,#sixth_row2,#sixth_row3,#sixth_row4,#Cell_Phones{
+    font-size: x-large;
+    font-weight: 900;
+    background-color: white;
+    position: relative;
+    padding-left: 20px;
+}
+#game{
+    margin-top: 10px;
+    transform-origin: center;
+}
+#game_l{
+    margin-top: 25px;
+    font-size:medium;  
+}
+#clean_tools{
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: small;
+}
+#home_store{
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: small;
+}
+#space_1{
+    display: flex;
+    gap: 19px;
+}
+#home_decor{
+    margin-top: 25px;
+    font-weight: 500;
+    font-size: small;
+}
+#bedding{
+    margin-top: 25px;
+    font-weight: 500;
+    font-size: small;
+}
+#space_2{
+    display: flex;
+    gap: 19px;
+}
+#home_l{
+    margin-top: 30px;
+    font-size:medium;   
+}
+#cooker{
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: medium;
+}
+#coffee{
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: medium;
+}
+#pots{
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: medium;
+}
+#kettle{
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: medium;
+}
+#bar_1{
+    display: flex;
+    gap: 18px;
+}
+#kitchen_l{
+    margin-top: 18px;
+    font-size:medium;  
+}
+#jeans,#tops{
+   margin-top: 8px;
+    font-weight: 500;
+    font-size: small; 
+}
+#dresses,#shoes{
+    margin-top: 25px;
+    font-weight: 500;
+    font-size: small;
+}
+#space_41,#space_42,#space_411,#space_422,#space_4111,#space_4122,#space_51,#space_52,#space_5211,#space_5212,#space_61,#space_62,#space_611,#space_622{
+    display: flex;
+    gap: 19px;
+}
+#all_deals{
+    margin-top: 30px;
+    font-size:medium;  
+}
+#space_21,#space_22,#space_211,#space_222,#space_4211,#space_4212,#space_511,#space_522,#space_5111,#space_5122,#space_6211,#space_6212{
+    display: flex;
+    gap: 19px;
+}
+#dining,#home_improve,#din,#home{
+    padding-top: 10px;
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: small; 
+}
+#decor,#bed_baths,#kitec,#health_beauty{
+    margin-top: 25px;
+    font-weight: 500;
+    font-size: small; 
+}
+#homearr_l,#wireless_l,#gearup_l,#most_l,#beauty_l{
+    margin-top: 28px;
+    font-size:medium; 
+}
+#toy,#dad_gift,#chair{
+    padding-top: 10px;
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: small; 
+}
+#toy_l,#dadg_l,#gamingmer_l,#fun_l,#topdeals_l,#watch_l,#levelPC_l,#toyages_l,#office_l,#homessential_l{
+    margin-top: 25px;
+    font-size:medium;  
+}
+#best_seller,#Home_Kitchen,#Video_Games,#Personal_Care,#Shop_now,#Cell_Phones{
+    height: 285px;
+    width: 95%;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+#top_india{
+    height: 285px;
+    width: 95%;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+#best_sel,#top,#Home_kit,#Egames,#personal,#Shop,#access{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    margin-left: -1px;
+}
+#charger,#screen,#electro_pen,#ipad,#screen_2,#aircon,#charger_2{
+    margin-top: 10px
+}
+#flexkarna,#flexkarna2{
+    display: flex;
+    gap: 10px;
+}
+#flexkarna2{
+    gap: 25px;
+}
+#smartphone,#watches,#cloth,#trackers,#backpack,#suitcase,#makeup,#brush,#apparel,#hats,#outdoor,#learning_toys,#books,#fashion,#women,#men,#laptop,#pcs,#ride,#building,#coffee_mac,#multi_cook{
+    padding-top: 10px;
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: small; 
+}
+#headphones,#tablets,#Equipment,#Deals,#accessories,#handbag,#sponge,#mirror,#action,#mugs,#action_F,#pretend,#pc,#beauty_,#girls,#boys,#harddrive,#monitor,#dolls,#pools,#cleaner,#steamer{
+    margin-top: 25px;
+    font-weight: 500;
+    font-size: small; 
+}
+#flexkarna3{
+    display: flex;
+    gap: 31px;
+}
+#flexkarna4{
+    display: flex;
+    gap: 31px;
+    margin-left: 20px;
+}
+#flexkarna5{
+    display: flex;
+    gap: 33px;
+}
+#Personal_Care,#best_seller,#Home_Kitchen,#Cell_Phones{
+    margin-bottom: 22px;
+}
+#flexkarna6{
+    display: flex;
+    gap: 27px;
+}
+#flexkarna7{
+    display: flex;
+    gap: 32px;
+}
+#middle_part{
+    height: 150px;
+    border: 1px solid #e9e9e9;
+    margin-top: 45px;
+    margin-left: 4px;
+    border-radius: 5px;
+}
+#middle_part1{
+    margin-top: 41px;
+    text-align: center;
+    font-size: x-large;
+    font-weight: 900;
+}
+#middle_part2{
+    margin-top: 10px;
+    text-align: center;
+    height: 25px;
+    background-color: #f5cb39;
+    border-radius: 45px;
+    width: 240px;
+    margin-left: 635px;
+    padding-top: 7px;
+    cursor: pointer;
+}
+#middle_part3{
+    text-align: center;
+    padding-top: 4px;
+    font-size: small;
+    margin-left: -15px;
+}
+#last_part1{
+    height: 35px;
+    background-color: #3c4c5e;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 14px;
+    margin-left: 4px;
+    font-weight: 500;
+}
+#last_part2{
+    height: 360px;
+    background-color: #223041;
+    margin-left: 4px;
+    color: rgba(255, 255, 255, 0.852);
+}
+#head{
+    margin-left: 265px;
+    padding-top: 40px;
+    display: flex;
+    gap: 115px;
+}
+#head_1{
+    flex-direction: column;
+    gap: 10px; 
+}
+#head_2{
+    flex-direction: column;
+    gap: 10px;
+}
+#last_part3{
+    height: 120px;
+    background-color: #223041;
+    margin-left: 4px;
+    border: 1px solid rgb(71, 69, 69);
+    display: flex;
+}
+#logo_ama{
+    margin-left: 460px;
+    margin-top: 44px;
+}
+#english{
+    height: 30px;
+    width: 112px;
+    border: 1px solid rgb(165, 161, 161);
+    margin-top:33px;
+    margin-left: 92px;
+    border-radius: 3px;
+    display: flex;
+    gap: 7px;
+}
+#earth{
+    margin-top: 7px;
+    margin-left: 6px;
+}
+#lang_eng{
+    margin-top: 6px;
+    color: rgb(195, 192, 192);
+    font-size: medium;
+}
+#option1{
+    margin-top: 2px;
+    margin-left: 8px
+}
+#option2{
+    margin-top: -13px;
+    margin-left: 8px;
+}
+#dollar{
+    height: 30px;
+    width: 150px;
+    border: 1px solid rgb(165, 161, 161);
+    margin-top: 33px;
+    margin-left: 7px;
+    border-radius: 3px;
+    display: flex;
+    gap: 5px;
+}
+#dol_ar{
+    margin-left: 5px;
+    margin-top: 8px;
+}
+#us{
+    color: rgb(195, 192, 192);
+    font-size: medium;
+    margin-top: 7px;
+}
+#united{
+    height: 30px;
+    width: 135px;
+    border: 1px solid rgb(165, 161, 161);
+    margin-top: 33px;
+    margin-left: 7px;
+    border-radius: 3px;
+    display: flex;
+    gap: 9px;
+}
+#usflag{
+    margin-left: 8px;
+    margin-top: 7px;
+}
+#unistate{
+    color: rgb(195, 192, 192);
+    margin-top: 7px;
+}
+#last_part4{
+    height: 420px;
+    background-color: #131a22;
+    margin-left: 4px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+#ama_mu,#ama_ad,#pm,#abe,#ACX,#sell_ama,#veeqo,#Ama_buis,#ama_glo,#ama_web,#audi,#box_off,#good,#imdb,#imdb_pro,#Kindle,#prime_video,#bop,#Woot,#zap,#ring,#wifi,#blink,#app,#subs_box,#pill{
+    color: rgba(255, 255, 255, 0.813);
+    margin-top: 21px;
+    font-weight: 500;
+}
+#first_row,#secondf_row,#thirdf_row,#fourthf_row{
+    display: flex;
+    font-size: small;
+    margin-left: 266px;
+    gap: 65px;
+}
+#secondf_row{
+    gap: 55px;
+    margin-top: -8px;
+}
+#thirdf_row{
+    margin-top: -5px;
+}
+#fourthf_row{
+    margin-top: -12px;
+}
+#stream,#songs,#reach,#score,#art,#audio,#start,#ship_shop,#every,#order_ship,#scalable,#listen,#movie,#book_review,#tv,#info,#indie,#distri,#design,#deals_an,#shoe,#smart,#k4,#sma,#crime,#top_sub,#pharm{
+    color: rgba(211, 211, 211, 0.678);
+}
+#songs,#they,#spend,#fash,#and,#publish,#easy,#account_1,#inven,#manage,#your_buis,#inter,#compu,#ser,#ori,#au,#per,#data,#an,#recomnd,#celeb,#enter,#need,#print,#easy_made,#easy_made2,#brand,#shena,#clo,#secure,#room,#ever,#alert,#to,#door,#sim{
+    margin-top: -2px;
+    color: rgba(211, 211, 211, 0.678);
+}
+#last{
+    display: flex;
+    font-size: small;
+    gap: 15px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 470px;
+}
+#phone_number{
+    color: white;
+    font-size: small;
+    margin-left: 649px;
+    margin-top: 4px;
+}
+#logo:hover{
+    border-color: white; 
+    left: 50px;
+    top: 50px;
+    cursor: pointer;
+    
+}
+#deli{
+    border: 2px solid transparent;     /* Space reserved */
+    box-sizing: border-box;
+    width:97px;
+    display: flex;
+    height: 60px;
+    cursor: pointer;
+}
+#deli:hover{
+    border-color: white;
+    display: flex;
+    cursor: pointer;
+}
+#identity:hover{
+    border-color: white;
+    cursor: pointer;
+}
+#acc{
+    border: 2px solid transparent;    
+    box-sizing: border-box;
+    width: 140px; 
+}
+#ret,#carticon,#all,#deal,#register,#prime,#gift,#customer,#sell{
+    border: 2px solid transparent;    
+    box-sizing: border-box;  
+}
+#acc:hover,#ret:hover,#carticon:hover,#all:hover,#deal:hover,#register:hover,#prime:hover,#gift:hover,#customer:hover,#sell:hover{
+    border-color: white;
+    cursor: pointer;
+}
+#deal::after{
+    margin-bottom: 2px;
+}
+#selecct:hover{
+    cursor: pointer;
+}
+#flag_side{
+    display: flex;
+    gap: 15px;
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    left: -360px;
+    width: 360px;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    overflow-y: auto;
+    border-right: 1px solid #ccc;
+    transition: left 0.3s ease;
+    z-index: 1000;
+    overflow-x: visible;
+}
+#sidebar.open {
+    left: 0;
+}
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: none;
+    z-index: 900;
+}
+#allMenuTrigger {
+      /* padding: 10px 16px; */
+      background-color: #232f3e;
+      color: white;
+      cursor: pointer;
+      /* margin-top: -8px; */
+}
+ #overlay.show {
+      display: block;
+    }
+#mainMenu{
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    overflow: hidden;
+    height: 100%;
+    border-top-left-radius: 10px;
+}
+.mainMenu{
+    padding-left:30px ;
+    transition: background-color 0.2s ease;
+}
+.submenu{
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    z-index: 1100;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    width: 100%;
+    margin-top: 55px;
+}
+#sign_side{
+    position: sticky;
+    top: 0;
+    background-color: #232F3E;
+    color: white;
+    padding: 10px;
+    z-index: 1;
+}
+#side_nav{
+    display: flex;
+    background-color: #232F3E;
+    gap: 5px;
+    border-top-left-radius: 8px;
+    margin-left: 2px;
+    flex-shrink: 0;
+
+}
+#helo{
+    margin-top: 10px;
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+}
+#menucontent{
+    flex: 1;
+    overflow-y: auto;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: -5px;
+}
+#prime_for,#music_for,#books_for,#app_for,#electric_for,#comp_for,#smart_for,#art_for,#see_for,#card_for,#shop_for,#live_for,#inter_for,#see2_for,#help_for1,#eng_for,#flag_side,#service_for,#sign_for,.back-btn,.p_for,#vid,#pri,#chan,#rent,#list,#rental,#anywhere,#star,#unlimit,.m_for,#fre,#pod,#webplay,#down,.k_for,#meet_k,#new_k,#kids_k,#paper_k,#paperkids_k,#edition_k,#scribe_k,.s_for,#books_k,#unlim_k,#read_k,.r_for,#app_k,#web_k,#device_k,#trade_kin,.st_for,#hme,#fire,#tabl,#searc,#manapp,#appsubs,#hep,.e_for,#sup,#photo,#elec_veh,#celphone,#comput,#gps,#hedp,#hmeaud,#offelec,#portauv,#servl,#serpl,#telvi,#vgca,#vidpro,#weartech,#readacc{
+    transition: background-color 0.2s ease;
+    justify-content: space-between;
+    align-items: center;
+    height: 20px;
+    padding: 11px 8px;
+    white-space: nowrap;
+    cursor: pointer;
+    padding-left: 30px;
+}
+#prime_for:hover,#music_for:hover,#books_for:hover,#app_for:hover,#electric_for:hover,#comp_for:hover,#smart_for:hover,#art_for:hover,#see_for:hover,#card_for:hover,#shop_for:hover,#live_for:hover,#inter_for:hover,#see2_for:hover,#help_for1:hover,#eng_for:hover,#flag_side:hover,#service_for:hover,#sign_for:hover,.back-btn:hover,#vid:hover,#pri:hover,#chan:hover,#rent:hover,#list:hover,#rental:hover,#anywhere:hover,#star:hover,#unlimit:hover,#fre:hover,#pod:hover,#webplay:hover,#down:hover,#meet_k:hover,#new_k:hover,#kids_k:hover,#paper_k:hover,#paperkids_k:hover,#edition_k:hover,#scribe_k:hover,#books_k:hover,#unlim_k:hover,#read_k:hover,#app_k:hover,#web_k:hover,#device_k:hover,#trade_kin:hover,#hme:hover,#fire:hover,#tabl:hover,#searc:hover,#manapp:hover,#appsubs:hover,#hep:hover,#sup:hover,#photo:hover,#elec_veh:hover,#celphone:hover,#comput:hover,#gps:hover,#hedp:hover,#hmeaud:hover,#offelec:hover,#portauv:hover,#servl:hover,#serpl:hover,#telvi:hover,#vgca:hover,#vidpro:hover,#weartech:hover,#readacc:hover{
+    background-color: rgba(228, 228, 228, 0.973);
+    font-weight: bold;
+}
+.c_for,#peri,#compo,#comtab,#dasto,#excom,#lapacc,#moni,#netpro,#powpro,#prints,#scan,#se,#tabacc,#tabpart,#warrn,.h_for,#amaho,#alexa,#homelight,#locks,#secsys,#plugs,#smadec,#heat,#sens,#ente,#pet,#hubs,#ki,#mops,#lawn,#winetwo,#otherso,.cr_for,#paind,#bead,#cra,#fabric,#fabdec,#needl,#croc,#tra,#prtm,#stamp,#sew,#partydec,#giftwr,.ca_for,#all_ca,#e_ca,#mail,#spe_ca,#ama_ca,#buis_ca,.man_for,#red,#balan,#reload,#liv_ama,#recliv_ama,.l_for,.i_for,#glo_sto,#shi,#vis_glo,.toggle-btn{
+    transition: background-color 0.2s ease;
+    justify-content: space-between;
+    align-items: center;
+    height: 20px;
+    padding: 11px 8px;
+    white-space: nowrap;
+    cursor: pointer;
+    padding-left: 30px;
+}
+#peri:hover,#compo:hover,#comtab:hover,#dasto:hover,#excom:hover,#lapacc:hover,#moni:hover,#netpro:hover,#powpro:hover,#prints:hover,#scan:hover,#se:hover,#tabacc:hover,#tabpart:hover,#warrn:hover,#amaho:hover,#alexa:hover,#homelight:hover,#locks:hover,#secsys:hover,#plugs:hover,#smadec:hover,#heat:hover,#sens:hover,#ente:hover,#pet:hover,#hubs:hover,#ki:hover,#mops:hover,#lawn:hover,#winetwo:hover,#otherso:hover,#paind:hover,#bead:hover,#cra:hover,#fabric:hover,#fabdec:hover,#needl:hover,#croc:hover,#tra:hover,#prtm:hover,#stamp:hover,#sew:hover,#partydec:hover,#giftwr:hover,#all_ca:hover,#e_ca:hover,#mail:hover,#spe_ca:hover,#ama_ca:hover,#buis_ca:hover,#red:hover,#balan:hover,#reload:hover,#liv_ama:hover,#recliv_ama:hover,#glo_sto:hover,#shi:hover,#vis_glo:hover,.toggle-btn:hover{
+    background-color: rgba(228, 228, 228, 0.973);
+    font-weight: bold;
+}
+#eng_for{
+    display: flex;
+}
+#flas{
+    margin-left: -30px;
+}
+
